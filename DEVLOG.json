@@ -5,6 +5,19 @@
   "source": "Wijzigingslog van Sigilmark, zonder ontwikkelaarsnotities.",
   "items": [
     {
+      "date": "2026-12-07",
+      "version": "0.28.1",
+      "url": "https://github.com/LTGmaster/kolonie-releases/releases/tag/v0.28.1",
+      "nl": {
+        "title": "Gebouwen botsen op hun echte vorm",
+        "summary": "Met de experimentele schakelaar Rastervrij telt bij het plaatsen alleen nog de echte vorm van een gebouw: twee gebouwen mogen vlak naast elkaar staan, ook als ze samen één tegel delen, en je sloopt precies het gebouw dat je aanwijst. Zonder de schakelaar speelt het spel precies als voorheen. Ook nieuw: de gebouwkop in het paneel toont voor alle gebouwen een 3D-icoon, het pauzemenu heeft grote icoontegels, en de techboom toont het lopende onderzoek en de wachtrij als duidelijke kaartjes."
+      },
+      "en": {
+        "title": "Buildings collide on their real shape",
+        "summary": "With the experimental Grid-free switch, only a building's real shape counts when you place it: two buildings may stand right next to each other, even when they share a single tile, and you demolish exactly the building you point at. Without the switch the game plays exactly as before. Also new: the building panel header shows a 3D icon for every building, the pause menu has big icon tiles, and the tech tree shows the current research and the queue as clear cards."
+      }
+    },
+    {
       "date": "2026-11-11",
       "version": "0.28.0.1",
       "url": "https://github.com/LTGmaster/kolonie-releases/releases/tag/v0.28.0.1",
