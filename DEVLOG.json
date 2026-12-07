@@ -1,0 +1,307 @@
+{
+  "schema": 1,
+  "game": "Sigilmark",
+  "updated": "2026-12-07",
+  "source": "Wijzigingslog van Sigilmark, zonder ontwikkelaarsnotities.",
+  "items": [
+    {
+      "date": "2026-11-11",
+      "version": "0.28.0.1",
+      "url": "https://github.com/LTGmaster/kolonie-releases/releases/tag/v0.28.0.1",
+      "nl": {
+        "title": "Expeditiescherm zonder hapering",
+        "summary": "Het expeditiescherm laat het spel niet meer haperen: bestemmingen aan de kust worden één keer opgezocht, niet bij elke voorraadwijziging. Wegen en kaartstukken bouwen ook merkelijk sneller op, en gedeelde logs komen weer binnen als twee computers dezelfde internetaansluiting delen."
+      },
+      "en": {
+        "title": "Expedition screen without stuttering",
+        "summary": "The expedition screen no longer makes the game stutter: coast destinations are looked up once, not on every stock change. Roads and map pieces also build noticeably faster, and shared logs arrive again when two computers share the same internet connection."
+      }
+    },
+    {
+      "date": "2026-11-11",
+      "version": "0.28.0",
+      "url": "https://github.com/LTGmaster/kolonie-releases/releases/tag/v0.28.0",
+      "nl": {
+        "title": "Geen raster meer in beeld",
+        "summary": "Het raster is uit beeld: je plaatst gebouwen op hun echte omtrek, in het groen of rood, en je ziet meteen waarom iets niet past. Wegen en akkers lopen vloeiend, bosranden en oevers zijn zachter, en onder Nieuwe functies kun je al een eerste experimenteel rastervrij pad uitproberen. Achter de schermen ligt het fundament klaar voor de volgende stappen."
+      },
+      "en": {
+        "title": "The grid is gone from the picture",
+        "summary": "The grid is gone from the picture: you place buildings on their real outline, in green or red, and you see at once why something does not fit. Roads and fields run smoothly, forest edges and shores are softer, and under New features you can already try a first experimental grid-free path. Behind the scenes the foundation is ready for the next steps."
+      }
+    },
+    {
+      "date": "2026-11-11",
+      "version": "0.27.13–0.27.13.1",
+      "url": "https://github.com/LTGmaster/kolonie-releases/releases/tag/v0.27.13.1",
+      "nl": {
+        "title": "Hout, zout op kolen en tevredenere huizen",
+        "summary": "Houthakkers kunnen scherpere bijlen en later een zaagkuil onderzoeken, en in de hut kan een bosbouwer meewerken zodat het bos niet opraakt. De zoutziederij draait ook op kolen en gaat dan iets sneller. Nieuwe huizen krijgen even rust, bij stakingen gaat voedsel eerst naar de huizen, en de tevredenheid daalt trager. De computerspeler blijft niet meer hangen bij het handelshuis, en je krijgt een duidelijk houtoverzicht."
+      },
+      "en": {
+        "title": "Wood, salt on coal and happier houses",
+        "summary": "Woodcutters can research sharper axes and later a saw pit, and a forester can work in the hut so the forest does not run out. The salt works also run on coal and then go a little faster. New houses get a short grace period, food goes to houses first during a strike, and happiness drops more slowly. The computer player no longer gets stuck at the trading post, and you get a clear wood overview."
+      }
+    },
+    {
+      "date": "2026-11-11",
+      "version": "0.27.9–0.27.12.1",
+      "url": "https://github.com/LTGmaster/kolonie-releases/releases/tag/v0.27.12.1",
+      "nl": {
+        "title": "Kolonies, havenlijn en een oneindige kaart",
+        "summary": "Je kunt onbeperkt kolonies stichten — elke volgende is duurder — en bij aankomst staat er meteen een starthaven. De computerspeler koloniseert mee, de aanvoerlijn tussen thuis en kolonie is sterker, en zeegevechten zijn uitgebreid. De wereld is voortaan altijd oneindig, ook in een vrij spel, samen spelen en de campagne; alleen de tutorial blijft een vaste kaart. Schepen, de havenlijn en zeeslag zijn duidelijker in beeld, en de kaartgrootte verdween uit het menu."
+      },
+      "en": {
+        "title": "Colonies, harbour line and an infinite map",
+        "summary": "You can found unlimited colonies — each next one costs more — and a start harbour is there as soon as you land. The computer player colonises too, the supply line between home and colony is stronger, and sea battles have been expanded. The world is now always infinite, in free play, multiplayer and the campaign; only the tutorial stays a fixed map. Ships, the harbour line and sea battles are clearer on screen, and the map-size option left the menu."
+      }
+    },
+    {
+      "date": "2026-11-11",
+      "version": "0.27.7–0.27.8",
+      "url": "https://github.com/LTGmaster/kolonie-releases/releases/tag/v0.27.8",
+      "nl": {
+        "title": "Koper, snellere houthakkers en een berg met steen",
+        "summary": "Bij elke start ligt er nu een berg met steen in de buurt, en houthakkers werken een stuk sneller. Daarna kwam koper in het spel: een kopermijn en een smelterij, snellere dragers en koperen pantser voor je ridders."
+      },
+      "en": {
+        "title": "Copper, faster woodcutters and a mountain of stone",
+        "summary": "Every start now has a stone mountain nearby, and woodcutters work noticeably faster. Then copper arrived: a copper mine and a smelter, faster carriers and copper armour for your knights."
+      }
+    },
+    {
+      "date": "2026-11-10",
+      "version": "0.27.0–0.27.6.1",
+      "url": "https://github.com/LTGmaster/kolonie-releases/releases/tag/v0.27.6.1",
+      "nl": {
+        "title": "Vrije plaatsing als standaard, geoloog en tutorial",
+        "summary": "Vrije plaatsing is nu overal de standaard: je zet gebouwen neer waar ze passen, zonder raster. De geoloog loopt echt het terrein over, bouwers zijn een eigen beroep, en een beschadigd gebouw stopt met werken tot het hersteld is. Je saves kun je via een eigen map tussen computers delen, de tutorial is bijgewerkt en de slotgracht oogt echter. Grote spellen haperen minder."
+      },
+      "en": {
+        "title": "Free placement as the default, geologist and tutorial",
+        "summary": "Free placement is now the default everywhere: you put buildings where they fit, without a grid. The geologist really walks the terrain, builders are a profession of their own, and a damaged building stops working until it is repaired. You can share saves between computers through a folder of your own, the tutorial has been updated and the moat looks more real. Large games stutter less."
+      }
+    },
+    {
+      "date": "2026-11-10",
+      "version": "0.26.0–0.26.7.1",
+      "url": "https://github.com/LTGmaster/kolonie-releases/releases/tag/v0.26.7.1",
+      "nl": {
+        "title": "Vrije plaatsing: zelf bepalen waar iets staat",
+        "summary": "Je plaatst gebouwen, vlaggen, wegen en akkers vrij in het landschap, met een bouwschim die meteen toont of iets past. Gebouwen gebruiken hun echte maat, zodat kleine hutten dichter bij elkaar mogen staan. De computerspeler volgt dezelfde regels, havens en scheepswerven staan op ware grootte, en je ziet zelf je vlaggen, wegen en grens. Wegen krijgen voorrang in het verkeer."
+      },
+      "en": {
+        "title": "Free placement: decide for yourself where things stand",
+        "summary": "You place buildings, flags, roads and fields freely in the landscape, with a placement ghost that shows at once whether something fits. Buildings use their real size, so small huts may stand closer together. The computer player follows the same rules, harbours and shipyards stand at true size, and you can see your own flags, roads and border. Roads get priority in traffic."
+      }
+    },
+    {
+      "date": "2026-11-09",
+      "version": "0.25.7–0.25.10",
+      "url": "https://github.com/LTGmaster/kolonie-releases/releases/tag/v0.25.10",
+      "nl": {
+        "title": "Duidelijker beeld, slimmere AI en minder haperingen",
+        "summary": "Seizoen, marktcontracten, de padvinder, de woestijn, expedities en rovers kregen een eigen plek in de interface, en de techboom is herschikt. De computerspeler bouwt bruggen, zoekt zelf naar erts en stookt beter in de winter. Bekende problemen zijn opgelost, het tutorialpaneel is terug, en late spellen haperen een stuk minder."
+      },
+      "en": {
+        "title": "A clearer picture, a smarter AI and less stuttering",
+        "summary": "Season, market contracts, the scout, the desert, expeditions and bandits each got their place in the interface, and the tech tree has been rearranged. The computer player builds bridges, prospects for ore on its own and heats better in winter. Known issues are fixed, the tutorial panel is back, and late games stutter a lot less."
+      }
+    },
+    {
+      "date": "2026-11-05",
+      "version": "0.25.0–0.25.6",
+      "url": "https://github.com/LTGmaster/kolonie-releases/releases/tag/v0.25.6",
+      "nl": {
+        "title": "Droogte, plaag, contracten en de padvinder",
+        "summary": "In de zomer kan het droog worden en in de herfst kan een plaag je velden treffen. Je kunt houtskool als betere winterwarmte onderzoeken, en een geoloog of padvinder op pad sturen naar etherkristal, ook buiten je grenzen. Op de markt sluit je contracten af, en in de wereld verschenen woestijn en kloven."
+      },
+      "en": {
+        "title": "Drought, blight, contracts and the scout",
+        "summary": "Summer can bring drought and autumn a blight on your fields. You can research charcoal as better winter heat, and send a geologist or scout after ether crystal, even beyond your borders. You take out contracts at the market, and desert and chasms appeared in the world."
+      }
+    },
+    {
+      "date": "2026-11-05",
+      "version": "0.24.22–0.24.25",
+      "url": "https://github.com/LTGmaster/kolonie-releases/releases/tag/v0.24.25",
+      "nl": {
+        "title": "Expeditieschip, roversdorpen en AI-bruggen",
+        "summary": "Je kunt een expeditieschip uitzenden om nieuwe kusten te verkennen. Roversdorpen zijn agressiever, en de computerspeler bouwt zelf bruggen over rivieren. Brug, weg en huis zijn duidelijker in de interface."
+      },
+      "en": {
+        "title": "Expedition ship, bandit villages and AI bridges",
+        "summary": "You can send out an expedition ship to explore new coasts. Bandit villages are more aggressive, and the computer player builds its own bridges over rivers. Bridge, road and house are clearer in the interface."
+      }
+    },
+    {
+      "date": "2026-11-05",
+      "version": "0.24.17–0.24.21",
+      "url": "https://github.com/LTGmaster/kolonie-releases/releases/tag/v0.24.21",
+      "nl": {
+        "title": "Nieuw gebouwpaneel en een overzichtelijkere voorraad",
+        "summary": "Elk gebouw kreeg een nieuwer infopaneel, met een portret, duidelijke balken en iconen voor brandstof en kosten. Water en voedsel staan apart, klei is in beeld, en de bouwbalk toont miniaturen. De wachttoren komt via onderzoek, en de techboom is iets duurder geworden."
+      },
+      "en": {
+        "title": "A new building panel and a clearer stock overview",
+        "summary": "Every building got a newer info panel, with a portrait, clear bars and icons for fuel and costs. Water and food are shown separately, clay is visible, and the build bar shows miniatures. The watchtower comes through research, and the tech tree has become a little more expensive."
+      }
+    },
+    {
+      "date": "2026-11-04",
+      "version": "0.24.10–0.24.16",
+      "url": "https://github.com/LTGmaster/kolonie-releases/releases/tag/v0.24.16",
+      "nl": {
+        "title": "Klei, zout, bruggen en een opgefrist dorp",
+        "summary": "Je wint klei en bakt stenen, en een waterput geeft drinkwater. Vruchtbare grond en zout zijn luxe voor je huizen, en mijnen krijgen bier zodat de werkers tevreden blijven. Je bouwt bruggen over rivieren, huizen kunnen direct in een hogere vorm, en wegen laat je opwaarderen. In het beeld zie je zout, vruchtbare grond en lobby's duidelijker."
+      },
+      "en": {
+        "title": "Clay, salt, bridges and a refreshed village",
+        "summary": "You gather clay and bake bricks, and a well gives drinking water. Fertile ground and salt are luxuries for your houses, and mines receive beer so the workers stay content. You build bridges over rivers, houses can be placed in a higher form right away, and you can upgrade roads. Salt, fertile ground and lobbies are clearer on screen."
+      }
+    },
+    {
+      "date": "2026-11-04",
+      "version": "0.24.5–0.24.9",
+      "url": "https://github.com/LTGmaster/kolonie-releases/releases/tag/v0.24.9",
+      "nl": {
+        "title": "Samen spelen op een echte server",
+        "summary": "In een samen-spel kun je opnieuw verbinden, spellen opslaan en een ontspoorde partij herstellen. Nieuwe functies zoals de geoloog, slijtage van wegen, zout water en tevredenheid werken ook samen. De server speelt zelf mee, je kunt meerdere lobby's op één server openen, en er is een Linux-server klaar om zelf een partij te hosten."
+      },
+      "en": {
+        "title": "Play together on a real server",
+        "summary": "In multiplayer you can reconnect, save games and repair a match that has gone out of sync. New features such as the geologist, road wear, salt water and happiness also work together. The server plays along, you can open several lobbies on one server, and a Linux server is ready if you want to host a match yourself."
+      }
+    },
+    {
+      "date": "2026-11-04",
+      "version": "0.24.0–0.24.4",
+      "url": "https://github.com/LTGmaster/kolonie-releases/releases/tag/v0.24.4",
+      "nl": {
+        "title": "Taverne, paardenfokkerij en geluk",
+        "summary": "Er is een taverne, en je ziet hoe tevreden je kolonisten zijn. Een paardenfokkerij levert paarden, en met ontzilting maak je van zout water zoet water. De computerspeler bouwt nu ook een taverne, paardenfokkerij en zoutziederij, en de techboom is opgeruimd."
+      },
+      "en": {
+        "title": "Tavern, horse stud and happiness",
+        "summary": "There is a tavern, and you can see how content your settlers are. A horse stud supplies horses, and desalination turns salt water into fresh water. The computer player now also builds a tavern, horse stud and salt works, and the tech tree has been tidied up."
+      }
+    },
+    {
+      "date": "2026-11-04",
+      "version": "0.23.0–0.23.2",
+      "url": "https://github.com/LTGmaster/kolonie-releases/releases/tag/v0.23.2",
+      "nl": {
+        "title": "De geoloog, wegenonderhoud en water",
+        "summary": "De geoloog trekt eropuit om erts en steen in de bergen te zoeken. Wegen slijten en hebben af en toe onderhoud nodig. Waterputten, oevers en zout water maken het landschap en je watervoorziening echter."
+      },
+      "en": {
+        "title": "The geologist, road maintenance and water",
+        "summary": "The geologist heads out to look for ore and stone in the mountains. Roads wear down and need maintenance from time to time. Wells, shores and salt water make the landscape and your water supply feel more real."
+      }
+    },
+    {
+      "date": "2026-11-04",
+      "version": "0.22.0.13–0.22.0.20",
+      "url": "https://github.com/LTGmaster/kolonie-releases/releases/tag/v0.22.0.20",
+      "nl": {
+        "title": "Mijnen in de berg, molens en een rustiger landschap",
+        "summary": "Je draait gebouwen met R, opslag werkt met echte voorraden, en de kust kun je verdedigen. Erts zit in de berg, mijnen en wegen mogen op de helling staan, en molens draaien weer. De bergen ogen rustiger en egaler, en een probleem met laden en bossen is opgelost."
+      },
+      "en": {
+        "title": "Mines in the mountain, mills and a calmer landscape",
+        "summary": "You rotate buildings with R, storage uses real stocks, and you can defend the coast. Ore sits in the mountain, mines and roads may stand on the slope, and mills turn again. The mountains look calmer and smoother, and a problem with loading and forests is fixed."
+      }
+    },
+    {
+      "date": "2026-11-01",
+      "version": "0.22.0.12",
+      "url": "https://github.com/LTGmaster/kolonie-releases/releases/tag/v0.22.0.12",
+      "nl": {
+        "title": "Onderzoekswachtrij en mijnen op de berg",
+        "summary": "Je kunt nu tot drie onderzoeken in de wachtrij zetten, en ertsmijnen en steengroeves mogen echt op de berg staan. Ook: een kleinere waterput, levend water in de slotgracht en naadloos aansluitende wegen."
+      },
+      "en": {
+        "title": "Research queue and mines on the mountain",
+        "summary": "You can now queue up to three researches, and ore mines and quarries can really stand on mountain tiles. Also: a smaller well, living water in the moat and roads that join up seamlessly."
+      }
+    },
+    {
+      "date": "2026-10-30",
+      "version": "0.22.0.1–0.22.0.11",
+      "url": "https://github.com/LTGmaster/kolonie-releases/releases/tag/v0.22.0.11",
+      "nl": {
+        "title": "Herkenbare gebouwen, geluid en muziek",
+        "summary": "Gebouwen zijn beter herkenbaar, de kolonisten zijn ronder en bewegen met gewrichten, en het spel kreeg geluid en muziek. Daarnaast een overzichtelijkere techboom, betere balans en een computerspeler die niet meer vastloopt."
+      },
+      "en": {
+        "title": "Recognisable buildings, sound and music",
+        "summary": "Buildings are easier to recognise, settlers are rounder and move with joints, and the game got sound and music. Plus a clearer tech tree, better balance and a computer player that no longer gets stuck."
+      }
+    },
+    {
+      "date": "2026-10-29",
+      "version": "0.22",
+      "url": "https://github.com/LTGmaster/kolonie-releases/releases/tag/v0.22",
+      "nl": {
+        "title": "Samen spelen: multiplayer",
+        "summary": "Sigilmark kan nu samen met vrienden gespeeld worden. Opnieuw verbinden en opslaan van multiplayerspellen staan gepland."
+      },
+      "en": {
+        "title": "Play together: multiplayer",
+        "summary": "Sigilmark can now be played together with friends. Reconnecting and saving multiplayer games are planned next."
+      }
+    },
+    {
+      "date": "2026-10-29",
+      "version": "0.21–0.21.6",
+      "url": "https://github.com/LTGmaster/kolonie-releases/releases/tag/v0.21.6",
+      "nl": {
+        "title": "Campagne, voedselketens en nieuwe woningen",
+        "summary": "De eerste twee campagnemissies, brood, jacht, bier, ijzer en veeteelt, en nieuwe woningen van rijhuis tot minikasteel. Ook handgeschilderde texturen en een slimmere computerspeler die verkent, plundert en handelt."
+      },
+      "en": {
+        "title": "Campaign, food chains and new homes",
+        "summary": "The first two campaign missions, bread, hunting, beer, iron and livestock, and new homes from terraced house to small castle. Also hand-painted textures and a smarter computer player that explores, raids and trades."
+      }
+    },
+    {
+      "date": "2026-10-28",
+      "version": "0.19–0.20.0.5",
+      "url": "https://github.com/LTGmaster/kolonie-releases/releases/tag/v0.20.0.5",
+      "nl": {
+        "title": "Kolonie heet nu Sigilmark",
+        "summary": "Het spel kreeg zijn nieuwe naam, een nieuwe stijl en een nieuw startscherm. Wilde dieren en wilde paarden trokken de wereld in, en de logistiek werkt voortaan zonder vlaggen."
+      },
+      "en": {
+        "title": "Kolonie is now Sigilmark",
+        "summary": "The game got its new name, a new style and a new start screen. Wild animals and wild horses moved into the world, and logistics now work without flags."
+      }
+    },
+    {
+      "date": "2026-10-26",
+      "version": "0.14.1–0.18.3",
+      "url": "https://github.com/LTGmaster/kolonie-releases/releases/tag/v0.18.3",
+      "nl": {
+        "title": "Handel, seizoenen en water",
+        "summary": "Handel, dag en nacht, seizoenen en wind kwamen erbij, net als roverskampen. Daarna volgden zee, rivieren, meren en eilanden, met stormvloeden en dijken."
+      },
+      "en": {
+        "title": "Trade, seasons and water",
+        "summary": "Trade, day and night, seasons and wind were added, as were bandit camps. Then came sea, rivers, lakes and islands, with storm floods and dikes."
+      }
+    },
+    {
+      "date": "2026-10-23",
+      "version": "0.8–0.14",
+      "url": "https://github.com/LTGmaster/kolonie-releases/releases/tag/v0.14",
+      "nl": {
+        "title": "De eerste speelbare versies",
+        "summary": "Een Windows-installer, een nieuw hoofdmenu en een vernieuwde interface. Al snel volgden vis en bevolking, een Engelse vertaling, scheepvaart, een techboom en reliëf in het landschap."
+      },
+      "en": {
+        "title": "The first playable versions",
+        "summary": "A Windows installer, a new main menu and a refreshed interface. Soon followed by fish and population, an English translation, shipping, a tech tree and terrain relief."
+      }
+    }
+  ]
+}
