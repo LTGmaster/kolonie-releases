@@ -1,9 +1,22 @@
 {
   "schema": 1,
   "game": "Sigilmark",
-  "updated": "2026-12-07",
+  "updated": "2026-12-13",
   "source": "Wijzigingslog van Sigilmark, zonder ontwikkelaarsnotities.",
   "items": [
+    {
+      "date": "2026-12-13",
+      "version": "0.28.2",
+      "url": "https://github.com/LTGmaster/kolonie-releases/releases/tag/v0.28.2",
+      "nl": {
+        "title": "Een onzichtbaar loopnetwerk als voorbereiding",
+        "summary": "Met de experimentele schakelaar Rastervrij bouwt het spel nu op de achtergrond een kaart van de beloopbare ruimte, met gebouwen, water en bergen als gaten. Het spel speelt nog precies zoals voorheen: dit is de voorbereiding op vloeiende, rechte looppaden in een volgende versie."
+      },
+      "en": {
+        "title": "An invisible walking network as preparation",
+        "summary": "With the experimental Grid-free switch, the game now builds a map of the walkable space in the background, with buildings, water and mountains as holes. The game still plays exactly as before: this prepares smooth, straight walking paths in a later version."
+      }
+    },
     {
       "date": "2026-12-07",
       "version": "0.28.1",
