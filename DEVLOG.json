@@ -1,9 +1,22 @@
 {
   "schema": 1,
   "game": "Sigilmark",
-  "updated": "2026-12-13",
+  "updated": "2026-12-15",
   "source": "Wijzigingslog van Sigilmark, zonder ontwikkelaarsnotities.",
   "items": [
+    {
+      "date": "2026-12-15",
+      "version": "0.28.3",
+      "url": "https://github.com/LTGmaster/kolonie-releases/releases/tag/v0.28.3",
+      "nl": {
+        "title": "Multiplayer- en updatebeveiliging verbeterd",
+        "summary": "Multiplayer- en updatebeveiliging verbeterd. Terugkeren in een lopend spel: een speler die even wegvalt, kan terugkomen op zijn eigen plek. Updates controleren: vanaf deze versie controleert het spel een gedownloade update met een digitale handtekening en start het de installer alleen als die klopt. Lobby's: een lobby die leeg is, sluit nu meteen zodra de maker ze verlaat, en anders na korte tijd."
+      },
+      "en": {
+        "title": "Multiplayer and update security improved",
+        "summary": "Multiplayer and update security improved. Returning to a running game: a player who briefly drops out can come back to their own place. Update verification: from this version on, the game checks a downloaded update with a digital signature and only starts the installer if it is valid. Lobbies: an empty lobby now closes as soon as its creator leaves, otherwise after a short time."
+      }
+    },
     {
       "date": "2026-12-13",
       "version": "0.28.2",
