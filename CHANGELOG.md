@@ -17,6 +17,13 @@ Alle versies van Sigilmark (Ltgnetwork; tot en met 0.19.1.1 heette het spel Kolo
 
 
 
+## 0.28.3 — Multiplayer- en updatebeveiliging verbeterd (2026-12-15)
+### Spel
+- **Multiplayer- en updatebeveiliging verbeterd**. Na een eigen beveiligingscontrole zijn een aantal punten in multiplayer, de lobbyserver en de automatische updates verstevigd. / *Multiplayer and update security improved. After our own security review, several points in multiplayer, the lobby server and automatic updates have been hardened.*
+- **Terugkeren in een lopend spel**: een speler die even wegvalt, kan terugkomen op zijn eigen plek. Iemand anders kan die plek niet meer overnemen. / *Returning to a running game: a player who briefly drops out can come back to their own place. Someone else can no longer take that place.*
+- **Updates controleren**: vanaf deze versie controleert het spel een gedownloade update met een digitale handtekening en start het de installer alleen als die klopt. Wie nog 0.28.2 of ouder heeft, krijgt deze versie gewoon aangeboden. / *Update verification: from this version on, the game checks a downloaded update with a digital signature and only starts the installer if it is valid. Players still on 0.28.2 or older are still offered this version as usual.*
+- **Lobby's**: een lobby die leeg is, sluit nu meteen zodra de maker ze verlaat, en anders na korte tijd. Zo blijven er geen lege lobby's openstaan. / *Lobbies: an empty lobby now closes as soon as its creator leaves, otherwise after a short time. This keeps empty lobbies from staying open.*
+- Het spelverloop is niet veranderd: dezelfde seed geeft dezelfde partij als in 0.28.2, en oude saves laden zoals voorheen. / *Play is unchanged: the same seed gives the same game as in 0.28.2, and old saves load as before.*
 ## 0.28.2 — Rastervrij: onzichtbaar loopnetwerk (2026-12-13)
 ### Spel
 - **Rastervrij (experimenteel): een loopnetwerk draait onzichtbaar mee**. Met de schakelaar "Rastervrij" aan bouwt het spel nu op de achtergrond een kaart van de beloopbare ruimte (gebouwen, water en bergen zijn gaten) waarop het paden kan vergelijken met de oude padzoeker. Dit verandert het spel nog niet: eenheden lopen precies zoals voorheen, en zonder de schakelaar is er niets veranderd. Het is de voorbereiding op vloeiende, rechte looppaden in een volgende versie. / *Grid-free (experimental): an invisible walking network runs alongside. With the "Grid-free" switch on, the game now builds a map of the walkable space in the background (buildings, water and mountains are holes) on which it can compare paths with the old pathfinder. This does not change play yet: units walk exactly as before, and with the switch off nothing has changed. It prepares smooth, straight walking paths in a later version.*
