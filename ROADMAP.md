@@ -1,6 +1,6 @@
 # Sigilmark — Roadmap
 
-Bijgewerkt bij versie 0.28.3. / *Updated with version 0.28.3.*
+Bijgewerkt bij versie 0.28.4. / *Updated with version 0.28.4.*
 
 ## Binnenkort — Gepland / Coming soon
 - **Hierna**: zie de roadmap. / *Coming next: see the roadmap.*
