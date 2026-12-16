@@ -1,9 +1,22 @@
 {
   "schema": 1,
   "game": "Sigilmark",
-  "updated": "2026-12-15",
+  "updated": "2026-12-17",
   "source": "Wijzigingslog van Sigilmark, zonder ontwikkelaarsnotities.",
   "items": [
+    {
+      "date": "2026-12-17",
+      "version": "0.28.4",
+      "url": "https://github.com/LTGmaster/kolonie-releases/releases/tag/v0.28.4",
+      "nl": {
+        "title": "Rastervrij: lopers volgen vrije paden",
+        "summary": "Rastervrij (experimenteel): lopers lopen over vrije paden. Kortere looptijden: lopers zijn in rastervrije partijen merkbaar vlugger ter plaatse (gemeten tot ongeveer een kwart minder looptijd); de economie blijft binnen 10% van voorheen. Multiplayer blijft gelijk lopen: rastervrij blijft volledig deterministisch, ook met meerdere processorkernen en na opslaan en laden. Zonder rastervrij is er niets veranderd: dezelfde seed geeft precies dezelfde partij als in 0.28.3."
+      },
+      "en": {
+        "title": "Grid-free (experimental): walkers follow free paths",
+        "summary": "Grid-free (experimental): walkers follow free paths. Shorter walking times: walkers in grid-free games reach their goal noticeably faster (measured up to about a quarter less walking time); the economy stays within 10% of before. Multiplayer stays in sync: grid-free stays fully deterministic, also with multiple processor cores and after saving and loading. Without grid-free nothing changed: the same seed gives exactly the same game as in 0.28.3."
+      }
+    },
     {
       "date": "2026-12-15",
       "version": "0.28.3",
