@@ -17,6 +17,12 @@ Alle versies van Sigilmark (Ltgnetwork; tot en met 0.19.1.1 heette het spel Kolo
 
 
 
+## 0.28.4 — Rastervrij: lopers volgen vrije paden (2026-12-17)
+### Spel
+- **Rastervrij (experimenteel): lopers lopen over vrije paden**. Met de schakelaar "Rastervrij" aan volgen dragers, krijgers, rovers, bewoners en de geoloog nu het onzichtbare loopnetwerk van 0.28.2: ze lopen in rechte lijnen en schuine hoeken rond gebouwen, water en bergen in plaats van van tegel naar tegel. Een vrij pad wordt alleen gebruikt als het sneller is dan de oude route. / *Grid-free (experimental): walkers follow free paths. With the "Grid-free" switch on, carriers, soldiers, raiders, residents and the geologist now follow the invisible walking network from 0.28.2: they walk in straight lines and diagonals around buildings, water and mountains instead of from tile to tile. A free path is only used when it is faster than the old route.*
+- **Kortere looptijden**: lopers zijn in rastervrije partijen merkbaar vlugger ter plaatse (gemeten tot ongeveer een kwart minder looptijd); de economie blijft binnen 10% van voorheen. / *Shorter walking times: walkers in grid-free games reach their goal noticeably faster (measured up to about a quarter less walking time); the economy stays within 10% of before.*
+- **Multiplayer blijft gelijk lopen**: rastervrij blijft volledig deterministisch, ook met meerdere processorkernen en na opslaan en laden. / *Multiplayer stays in sync: grid-free stays fully deterministic, also with multiple processor cores and after saving and loading.*
+- Zonder rastervrij is er niets veranderd: dezelfde seed geeft precies dezelfde partij als in 0.28.3. Oude saves (ook rastervrije van 0.28.0 tot 0.28.3) laden en spelen zoals voorheen. / *Without grid-free nothing changed: the same seed gives exactly the same game as in 0.28.3. Old saves (including grid-free saves from 0.28.0 to 0.28.3) load and play as before.*
 ## 0.28.3 — Multiplayer- en updatebeveiliging verbeterd (2026-12-15)
 ### Spel
 - **Multiplayer- en updatebeveiliging verbeterd**. Na een eigen beveiligingscontrole zijn een aantal punten in multiplayer, de lobbyserver en de automatische updates verstevigd. / *Multiplayer and update security improved. After our own security review, several points in multiplayer, the lobby server and automatic updates have been hardened.*
